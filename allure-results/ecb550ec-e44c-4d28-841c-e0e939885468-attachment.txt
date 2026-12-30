@@ -1,0 +1,39 @@
+
+
+#
+# Fatal error in , line 0
+# Fatal process out of memory: Zone
+#
+#
+#
+#FailureMessage Object: 000000D0027F54E0
+----- Native stack trace -----
+
+
+
+#
+# Fatal error in , line 0
+# Fatal process out of memory: Zone
+#
+#
+#
+#FailureMessage Object: 000000D001FF5DF0
+----- Native stack trace -----
+
+ 1: 00007FF7849BC23B 
+ 2: 00007FF7848AD91F 
+ 3: 00007FF7857C7862 
+ 4: 00007FF78538E663 
+ 5: 00007FF784E710B4 
+ 6: 00007FF785903D8D 
+ 7: 00007FF785903EAE 
+ 8: 00007FF785891245 
+ 9: 00007FF78588D905 
+10: 00007FF7858893AA 
+11: 00007FF7852FD031 
+12: 00007FF7852C9F31 
+13: 00007FF7848B03FD 
+14: 00007FF784A0FFBD 
+15: 00007FF785BEAE80 
+16: 00007FFB6697DDA7 
+17: 00007FFB68B59C6C 

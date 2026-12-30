@@ -1,0 +1,3 @@
+nom du test: login valide
+statu du test : passed
+temp dexecution : 1505

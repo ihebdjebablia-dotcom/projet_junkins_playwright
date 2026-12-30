@@ -1,0 +1,32 @@
+
+<--- Last few GCs --->
+
+[22876:0000029DA9470080]     1001 ms: Mark-Compact (reduce) 37.1 (55.3) -> 34.7 (38.8) MB, 14.08 / 0.00 ms  (average mu = 0.968, current mu = 0.968) last resort; GC in old space requested
+[22876:0000029DA9470080]     1029 ms: Mark-Compact (reduce) 34.7 (38.8) -> 34.7 (36.5) MB, 27.12 / 0.00 ms  (average mu = 0.913, current mu = 0.001) last resort; GC in old space requested
+
+
+<--- JS stacktrace --->
+
+FATAL ERROR: CALL_AND_RETRY_LAST Allocation failed - JavaScript heap out of memory
+----- Native stack trace -----
+
+ 1: 00007FF7849BC23B node::SetCppgcReference+19883
+ 2: 00007FF78492B1B8 v8::base::CPU::num_virtual_address_bits+93912
+ 3: 00007FF7853A51D1 v8::Isolate::ReportExternalAllocationLimitReached+65
+ 4: 00007FF78538E858 v8::Function::Experimental_IsNopFunction+1336
+ 5: 00007FF785203FB3 v8::Platform::SystemClockTimeMillis+740371
+ 6: 00007FF78520BC7E v8::Platform::SystemClockTimeMillis+772318
+ 7: 00007FF78521C82A v8::Platform::SystemClockTimeMillis+840842
+ 8: 00007FF785221308 v8::Platform::SystemClockTimeMillis+860008
+ 9: 00007FF78520B521 v8::Platform::SystemClockTimeMillis+770433
+10: 00007FF785217B04 v8::Platform::SystemClockTimeMillis+821092
+11: 00007FF7853A1429 v8::String::NewFromUtf8+153
+12: 00007FF78491D29A v8::base::CPU::num_virtual_address_bits+36794
+13: 00007FF78535B71E v8::SharedValueConveyor::SharedValueConveyor+416126
+14: 00007FF78535B31A v8::SharedValueConveyor::SharedValueConveyor+415098
+15: 00007FF78535B5DF v8::SharedValueConveyor::SharedValueConveyor+415807
+16: 00007FF78535B450 v8::SharedValueConveyor::SharedValueConveyor+415408
+17: 00007FF78545055E v8::PropertyDescriptor::writable+652030
+18: 00007FF7853C1600 v8::PropertyDescriptor::writable+66464
+19: 00007FF7853C1600 v8::PropertyDescriptor::writable+66464
+20: 00007FF70561731E 
